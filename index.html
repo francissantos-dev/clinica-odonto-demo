@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica OdontoPrime | Sorria com Confiança</title>
+
+<style>
+:root {
+  --primary: #0b5ed7;
+  --secondary: #e6f0ff;
+  --accent: #20c997;
+  --dark: #1f2937;
+  --light: #ffffff;
+  --gray: #f3f4f6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, var(--primary), #0a4db3);
+  color: white;
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.hero {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.btn {
+  background: var(--accent);
+  color: white;
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #17a589;
+}
+
+section {
+  padding: 80px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+}
+
+.services, .features, .testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.cta {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+footer {
+  background: var(--dark);
+  color: #d1d5db;
+  padding: 40px 20px;
+}
+
+footer p {
+  text-align: center;
+}
+
+@media(max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <div class="nav">
+      <h2>OdontoPrime</h2>
+      <div>
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div>
+        <h1>Cuidamos do seu sorriso com tecnologia e excelência</h1>
+        <p>Tratamentos odontológicos modernos, seguros e personalizados para toda a família.</p>
+        <a href="#contato" class="btn">Agendar Consulta</a>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5"
+        style="width:100%; border-radius:12px;">
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="servicos">
+  <div class="container">
+    <div class="section-title">
+      <h2>Nossos Serviços</h2>
+      <p>Atendimento completo em odontologia</p>
+    </div>
+
+    <div class="services">
+      <div class="card">Clínica Geral</div>
+      <div class="card">Implantes Dentários</div>
+      <div class="card">Ortodontia</div>
+      <div class="card">Estética Dental</div>
+    </div>
+  </div>
+</section>
+
+<section id="diferenciais" style="background:var(--gray)">
+  <div class="container">
+    <div class="section-title">
+      <h2>Por que escolher a OdontoPrime?</h2>
+    </div>
+
+    <div class="features">
+      <div class="card">✔ Profissionais qualificados</div>
+      <div class="card">✔ Equipamentos modernos</div>
+      <div class="card">✔ Atendimento humanizado</div>
+      <div class="card">✔ Localização estratégica</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>O que nossos pacientes dizem</h2>
+    </div>
+
+    <div class="testimonials">
+      <div class="card">“Atendimento excelente, super recomendo!”</div>
+      <div class="card">“Minha experiência foi incrível do início ao fim.”</div>
+      <div class="card">“Clínica moderna e muito profissional.”</div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="cta">
+  <h2>Agende sua consulta agora mesmo</h2>
+  <p>Clique no botão abaixo e fale conosco pelo WhatsApp</p>
+  <br>
+  <a class="btn" href="https://wa.me/5500000000000" target="_blank">Falar no WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2025 OdontoPrime • Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
